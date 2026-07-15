@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.db
+
+# Node
+node_modules/
+dist/
+
+# ML artifacts (optional - bade files, chahe to rakh sakta hai)
+# backend/app/ml/artifacts/
+
+# OS files
+.DS_Store
+Thumbs.db
